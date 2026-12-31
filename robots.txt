@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aslapropertyservices.co.uk/sitemap.xml
